@@ -1,0 +1,94 @@
+[
+  {
+    "_id": "HOS001",
+    "reservaId": "RES001",
+    "checkInReal": "2025-04-10T14:10",
+    "checkOutReal": "2025-04-15T11:00",
+    "servicosConsumidos": [
+      { "nome": "Café da manhã", "valor": 30, "data": "2025-04-11" },
+      { "nome": "Spa", "valor": 150, "data": "2025-04-13" }
+    ]
+  },
+  {
+    "_id": "HOS002",
+    "reservaId": "RES002",
+    "checkInReal": "2025-04-12T15:00",
+    "checkOutReal": "2025-04-14T10:40",
+    "servicosConsumidos": [
+      { "nome": "Café da manhã", "valor": 30, "data": "2025-04-13" }
+    ]
+  },
+  {
+    "_id": "HOS003",
+    "reservaId": "RES003",
+    "checkInReal": "2025-04-18T14:30",
+    "checkOutReal": "2025-04-22T11:10",
+    "servicosConsumidos": [
+      { "nome": "Lavanderia", "valor": 60, "data": "2025-04-20" }
+    ]
+  },
+  {
+    "_id": "HOS004",
+    "reservaId": "RES004",
+    "checkInReal": "2025-04-20T13:50",
+    "checkOutReal": "2025-04-23T11:00",
+    "servicosConsumidos": [
+      { "nome": "Café da manhã", "valor": 30, "data": "2025-04-21" },
+      { "nome": "Serviço de quarto", "valor": 80, "data": "2025-04-22" }
+    ]
+  },
+  {
+    "_id": "HOS005",
+    "reservaId": "RES005",
+    "checkInReal": "2025-04-25T14:00",
+    "checkOutReal": "2025-04-28T11:30",
+    "servicosConsumidos": []
+  },
+  {
+    "_id": "HOS006",
+    "reservaId": "RES006",
+    "checkInReal": "2025-04-27T15:10",
+    "checkOutReal": "2025-04-30T11:00",
+    "servicosConsumidos": [
+      { "nome": "Spa", "valor": 200, "data": "2025-04-29" }
+    ]
+  },
+  {
+    "_id": "HOS007",
+    "reservaId": "RES007",
+    "checkInReal": "2025-05-01T14:05",
+    "checkOutReal": "2025-05-04T11:00",
+    "servicosConsumidos": [
+      { "nome": "Café da manhã", "valor": 30, "data": "2025-05-02" },
+      { "nome": "Academia Premium", "valor": 50, "data": "2025-05-03" }
+    ]
+  },
+  {
+    "_id": "HOS008",
+    "reservaId": "RES008",
+    "checkInReal": "2025-05-03T14:20",
+    "checkOutReal": "2025-05-06T11:15",
+    "servicosConsumidos": [
+      { "nome": "Lavanderia", "valor": 70, "data": "2025-05-04" }
+    ]
+  },
+  {
+    "_id": "HOS009",
+    "reservaId": "RES009",
+    "checkInReal": "2025-05-05T15:00",
+    "checkOutReal": "2025-05-07T11:00",
+    "servicosConsumidos": [
+      { "nome": "Serviço de quarto", "valor": 90, "data": "2025-05-06" }
+    ]
+  },
+  {
+    "_id": "HOS010",
+    "reservaId": "RES010",
+    "checkInReal": "2025-05-07T14:00",
+    "checkOutReal": "2025-05-10T11:00",
+    "servicosConsumidos": [
+      { "nome": "Café da manhã", "valor": 30, "data": "2025-05-08" },
+      { "nome": "Spa", "valor": 180, "data": "2025-05-09" }
+    ]
+  }
+]

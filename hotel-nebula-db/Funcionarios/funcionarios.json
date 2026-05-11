@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "FUNC001",
+    "nome": "Carlos Lima",
+    "cargo": "Recepcionista",
+    "turno": "Manhã",
+    "dataAdmissao": "2022-03-15",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC002",
+    "nome": "Juliana Mendes",
+    "cargo": "Recepcionista",
+    "turno": "Noite",
+    "dataAdmissao": "2023-01-10",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC003",
+    "nome": "Roberto Nogueira",
+    "cargo": "Gerente Geral",
+    "turno": "Administrativo",
+    "dataAdmissao": "2020-08-01",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC004",
+    "nome": "Sandra Pacheco",
+    "cargo": "Camareira",
+    "turno": "Manhã",
+    "dataAdmissao": "2021-05-22",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC005",
+    "nome": "Marcos Ribeiro",
+    "cargo": "Camareiro",
+    "turno": "Tarde",
+    "dataAdmissao": "2021-11-10",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC006",
+    "nome": "Paula Costa",
+    "cargo": "Coordenadora de Serviços",
+    "turno": "Administrativo",
+    "dataAdmissao": "2019-02-18",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC007",
+    "nome": "Diego Fernandes",
+    "cargo": "Técnico de Manutenção",
+    "turno": "Manhã",
+    "dataAdmissao": "2022-09-05",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC008",
+    "nome": "Renata Azevedo",
+    "cargo": "Atendente de Serviços",
+    "turno": "Tarde",
+    "dataAdmissao": "2023-04-03",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC009",
+    "nome": "Eduardo Freitas",
+    "cargo": "Segurança",
+    "turno": "Noite",
+    "dataAdmissao": "2020-12-14",
+    "ativo": true
+  },
+  {
+    "_id": "FUNC010",
+    "nome": "Luciana Torres",
+    "cargo": "Supervisora de Andar",
+    "turno": "Manhã",
+    "dataAdmissao": "2018-07-30",
+    "ativo": true
+  }
+]

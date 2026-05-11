@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "RES001",
+    "hospede": {
+      "id": "HSP001",
+      "nome": "Ana Souza"
+    },
+    "quartoId": "Q101",
+    "dataEntrada": "2025-04-10",
+    "dataSaida": "2025-04-15",
+    "status": "finalizada",
+    "dataReserva": "2025-03-20"
+  },
+  {
+    "_id": "RES002",
+    "hospede": {
+      "id": "HSP002",
+      "nome": "João Pereira"
+    },
+    "quartoId": "Q102",
+    "dataEntrada": "2025-04-12",
+    "dataSaida": "2025-04-14",
+    "status": "finalizada",
+    "dataReserva": "2025-03-25"
+  },
+  {
+    "_id": "RES003",
+    "hospede": {
+      "id": "HSP003",
+      "nome": "Mariana Alves"
+    },
+    "quartoId": "Q201",
+    "dataEntrada": "2025-04-18",
+    "dataSaida": "2025-04-22",
+    "status": "finalizada",
+    "dataReserva": "2025-04-01"
+  },
+  {
+    "_id": "RES004",
+    "hospede": {
+      "id": "HSP004",
+      "nome": "Carlos Oliveira"
+    },
+    "quartoId": "Q202",
+    "dataEntrada": "2025-04-20",
+    "dataSaida": "2025-04-23",
+    "status": "finalizada",
+    "dataReserva": "2025-04-05"
+  },
+  {
+    "_id": "RES005",
+    "hospede": {
+      "id": "HSP005",
+      "nome": "Fernanda Lima"
+    },
+    "quartoId": "Q301",
+    "dataEntrada": "2025-04-25",
+    "dataSaida": "2025-04-28",
+    "status": "finalizada",
+    "dataReserva": "2025-04-10"
+  },
+  {
+    "_id": "RES006",
+    "hospede": {
+      "id": "HSP002",
+      "nome": "João Pereira"
+    },
+    "quartoId": "Q302",
+    "dataEntrada": "2025-04-27",
+    "dataSaida": "2025-04-30",
+    "status": "finalizada",
+    "dataReserva": "2025-04-15"
+  },
+  {
+    "_id": "RES007",
+    "hospede": {
+      "id": "HSP006",
+      "nome": "Rafael Martins"
+    },
+    "quartoId": "Q201",
+    "dataEntrada": "2025-05-01",
+    "dataSaida": "2025-05-04",
+    "status": "finalizada",
+    "dataReserva": "2025-04-20"
+  },
+  {
+    "_id": "RES008",
+    "hospede": {
+      "id": "HSP007",
+      "nome": "Patrícia Gomes"
+    },
+    "quartoId": "Q302",
+    "dataEntrada": "2025-05-03",
+    "dataSaida": "2025-05-06",
+    "status": "finalizada",
+    "dataReserva": "2025-04-22"
+  },
+  {
+    "_id": "RES009",
+    "hospede": {
+      "id": "HSP003",
+      "nome": "Mariana Alves"
+    },
+    "quartoId": "Q102",
+    "dataEntrada": "2025-05-05",
+    "dataSaida": "2025-05-07",
+    "status": "finalizada",
+    "dataReserva": "2025-04-28"
+  },
+  {
+    "_id": "RES010",
+    "hospede": {
+      "id": "HSP008",
+      "nome": "Lucas Ferreira"
+    },
+    "quartoId": "Q301",
+    "dataEntrada": "2025-05-07",
+    "dataSaida": "2025-05-10",
+    "status": "finalizada",
+    "dataReserva": "2025-04-30"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "PGT001",
+    "hospedagemId": "HOS001",
+    "valor": 2550,
+    "formaPagamento": "Cartão de Crédito",
+    "status": "Pago",
+    "dataPagamento": "2025-04-15"
+  },
+  {
+    "_id": "PGT002",
+    "hospedagemId": "HOS002",
+    "valor": 630,
+    "formaPagamento": "Cartão de Débito",
+    "status": "Pago",
+    "dataPagamento": "2025-04-14"
+  },
+  {
+    "_id": "PGT003",
+    "hospedagemId": "HOS003",
+    "valor": 2140,
+    "formaPagamento": "Pix",
+    "status": "Pago",
+    "dataPagamento": "2025-04-22"
+  },
+  {
+    "_id": "PGT004",
+    "hospedagemId": "HOS004",
+    "valor": 1040,
+    "formaPagamento": "Cartão de Crédito",
+    "status": "Pago",
+    "dataPagamento": "2025-04-23"
+  },
+  {
+    "_id": "PGT005",
+    "hospedagemId": "HOS005",
+    "valor": 1950,
+    "formaPagamento": "Pix",
+    "status": "Pago",
+    "dataPagamento": "2025-04-28"
+  },
+  {
+    "_id": "PGT006",
+    "hospedagemId": "HOS006",
+    "valor": 1700,
+    "formaPagamento": "Cartão de Crédito",
+    "status": "Pago",
+    "dataPagamento": "2025-04-30"
+  },
+  {
+    "_id": "PGT007",
+    "hospedagemId": "HOS007",
+    "valor": 1650,
+    "formaPagamento": "Pix",
+    "status": "Pago",
+    "dataPagamento": "2025-05-04"
+  },
+  {
+    "_id": "PGT008",
+    "hospedagemId": "HOS008",
+    "valor": 1570,
+    "formaPagamento": "Cartão de Débito",
+    "status": "Pago",
+    "dataPagamento": "2025-05-06"
+  },
+  {
+    "_id": "PGT009",
+    "hospedagemId": "HOS009",
+    "valor": 640,
+    "formaPagamento": "Pix",
+    "status": "Pago",
+    "dataPagamento": "2025-05-07"
+  },
+  {
+    "_id": "PGT010",
+    "hospedagemId": "HOS010",
+    "valor": 2330,
+    "formaPagamento": "Cartão de Crédito",
+    "status": "Pago",
+    "dataPagamento": "2025-05-10"
+  }
+]

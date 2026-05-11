@@ -1,0 +1,102 @@
+[
+  {
+    "_id": "Q101",
+    "numero": 101,
+    "andar": 1,
+    "tipo": "Luxo",
+    "capacidade": 2,
+    "precoDiaria": 480,
+    "caracteristicas": ["vista para o mar", "banheira", "ar-condicionado", "cama king"],
+    "status": "disponivel"
+  },
+  {
+    "_id": "Q102",
+    "numero": 102,
+    "andar": 1,
+    "tipo": "Standard",
+    "capacidade": 2,
+    "precoDiaria": 300,
+    "caracteristicas": ["ar-condicionado", "wi-fi"],
+    "status": "ocupado"
+  },
+  {
+    "_id": "Q103",
+    "numero": 103,
+    "andar": 1,
+    "tipo": "Standard",
+    "capacidade": 1,
+    "precoDiaria": 250,
+    "caracteristicas": ["ar-condicionado", "mesa de trabalho"],
+    "status": "disponivel"
+  },
+  {
+    "_id": "Q201",
+    "numero": 201,
+    "andar": 2,
+    "tipo": "Luxo",
+    "capacidade": 3,
+    "precoDiaria": 520,
+    "caracteristicas": ["vista para a cidade", "banheira", "varanda"],
+    "status": "ocupado"
+  },
+  {
+    "_id": "Q202",
+    "numero": 202,
+    "andar": 2,
+    "tipo": "Standard",
+    "capacidade": 2,
+    "precoDiaria": 320,
+    "caracteristicas": ["ar-condicionado", "televisao"],
+    "status": "manutencao"
+  },
+  {
+    "_id": "Q203",
+    "numero": 203,
+    "andar": 2,
+    "tipo": "Executivo",
+    "capacidade": 2,
+    "precoDiaria": 400,
+    "caracteristicas": ["mesa de trabalho", "wi-fi", "cafeteira"],
+    "status": "disponivel"
+  },
+  {
+    "_id": "Q301",
+    "numero": 301,
+    "andar": 3,
+    "tipo": "Luxo Premium",
+    "capacidade": 2,
+    "precoDiaria": 650,
+    "caracteristicas": ["vista panoramica", "banheira", "hidromassagem", "varanda"],
+    "status": "ocupado"
+  },
+  {
+    "_id": "Q302",
+    "numero": 302,
+    "andar": 3,
+    "tipo": "Luxo",
+    "capacidade": 2,
+    "precoDiaria": 500,
+    "caracteristicas": ["vista parcial do mar", "cama queen", "ar-condicionado"],
+    "status": "ocupado"
+  },
+  {
+    "_id": "Q303",
+    "numero": 303,
+    "andar": 3,
+    "tipo": "Executivo",
+    "capacidade": 1,
+    "precoDiaria": 380,
+    "caracteristicas": ["mesa de trabalho", "cadeira ergonomica", "wi-fi"],
+    "status": "disponivel"
+  },
+  {
+    "_id": "Q304",
+    "numero": 304,
+    "andar": 3,
+    "tipo": "Standard",
+    "capacidade": 2,
+    "precoDiaria": 290,
+    "caracteristicas": ["televisao", "ar-condicionado"],
+    "status": "disponivel"
+  }
+]

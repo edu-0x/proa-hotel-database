@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "FDB001",
+    "hospedeId": "HSP001",
+    "quartoId": "Q101",
+    "nota": 5,
+    "comentario": "Experiência excelente, quarto muito confortável e limpeza impecável.",
+    "data": "2025-04-16"
+  },
+  {
+    "_id": "FDB002",
+    "hospedeId": "HSP002",
+    "quartoId": "Q102",
+    "nota": 4,
+    "comentario": "Ótima localização e atendimento cordial. Apenas o check-in foi um pouco demorado.",
+    "data": "2025-04-18"
+  },
+  {
+    "_id": "FDB003",
+    "hospedeId": "HSP003",
+    "quartoId": "Q201",
+    "nota": 5,
+    "comentario": "Vista incrível e ótimo custo-benefício. Voltaria com certeza.",
+    "data": "2025-04-20"
+  },
+  {
+    "_id": "FDB004",
+    "hospedeId": "HSP004",
+    "quartoId": "Q202",
+    "nota": 3,
+    "comentario": "O quarto era bom, mas o ar-condicionado apresentou problemas.",
+    "data": "2025-04-21"
+  },
+  {
+    "_id": "FDB005",
+    "hospedeId": "HSP005",
+    "quartoId": "Q301",
+    "nota": 5,
+    "comentario": "Estadia perfeita, serviço de quarto rápido e muito eficiente.",
+    "data": "2025-04-23"
+  },
+  {
+    "_id": "FDB006",
+    "hospedeId": "HSP002",
+    "quartoId": "Q101",
+    "nota": 4,
+    "comentario": "Quarto bem organizado e silencioso, ideal para descansar.",
+    "data": "2025-04-25"
+  },
+  {
+    "_id": "FDB007",
+    "hospedeId": "HSP006",
+    "quartoId": "Q302",
+    "nota": 2,
+    "comentario": "Esperava mais pelo valor pago. Banheiro precisava de manutenção.",
+    "data": "2025-04-26"
+  },
+  {
+    "_id": "FDB008",
+    "hospedeId": "HSP007",
+    "quartoId": "Q201",
+    "nota": 5,
+    "comentario": "Funcionários muito educados e estrutura excelente.",
+    "data": "2025-04-28"
+  },
+  {
+    "_id": "FDB009",
+    "hospedeId": "HSP003",
+    "quartoId": "Q102",
+    "nota": 4,
+    "comentario": "Boa experiência no geral, café da manhã bastante variado.",
+    "data": "2025-05-01"
+  },
+  {
+    "_id": "FDB010",
+    "hospedeId": "HSP008",
+    "quartoId": "Q301",
+    "nota": 5,
+    "comentario": "Hotel moderno, confortável e muito bem localizado.",
+    "data": "2025-05-03"
+  }
+]
